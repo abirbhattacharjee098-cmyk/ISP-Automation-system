@@ -1,0 +1,58 @@
+﻿
+docker : You are using 
+Node.js 18.20.8. Vite 
+requires Node.js 
+version 20.19+ or 
+22.12+. Please upgrade 
+your Node.js version.
+At line:1 char:1
++ docker logs 
+isp-frontend 2>&1 | 
+Out-File 
+frontend_error.log 
+-Encoding ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (You are using   
+  N...ode.js versio    
+n.:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+file:///app/node_module
+s/vite/dist/node/cli.js
+:542
+				
+this.dispatchEvent(new 
+CustomEvent("command:!"
+, { detail: command 
+}));
+				                   
+    ^
+
+ReferenceError: 
+CustomEvent is not 
+defined
+    at CAC.parse (file:
+///app/node_modules/vit
+e/dist/node/cli.js:542:
+28)
+    at file:///app/node
+_modules/vite/dist/node
+/cli.js:835:5
+    at ModuleJob.run (n
+ode:internal/modules/es
+m/module_job:195:25)
+    at async 
+ModuleLoader.import (no
+de:internal/modules/esm
+/loader:337:24)
+
+Node.js v18.20.8
+> isp-frontend@0.0.0 dev
+> vite --host 0.0.0.0
+
