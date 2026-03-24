@@ -1,5 +1,4 @@
 # ISP Automation System
-Built with the Antigravity automation layer.
 
 ## Architecture
 - **Backend:** Spring Boot 3, Java 17, Spring Data JPA, JWT, Application Events.
@@ -56,5 +55,5 @@ docker-compose up -d --build
 ```
 
 ## Features
-- Simulated "Antigravity Scheduler" that checks inactive plans and bills at night.
+- Checking of inactive plans and bills at night.
 - Dark mode modern aesthetics with TailwindCSS.
