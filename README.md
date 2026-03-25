@@ -55,5 +55,10 @@ docker-compose up -d --build
 ```
 
 ## Features
-- Checking of inactive plans and bills at night.
+- Simulated "Antigravity Scheduler" that checks inactive plans and bills at night.
 - Dark mode modern aesthetics with TailwindCSS.
+
+## 📄 Documentation
+
+Detailed documentation available here:
+./docs/PROJECT_DOCS.md
