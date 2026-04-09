@@ -37,7 +37,7 @@ public class BillService {
         bill.setStatus(BillStatus.PAID);
         bill = billRepository.save(bill);
         
-        // Auto-activation after payment (Antigravity Behavior)
+        // Auto-activation after payment (Automated Behavior)
         if (bill.getCustomer().getStatus() == CustomerStatus.SUSPENDED) {
             boolean hasOtherUnpaid = billRepository.findByCustomerId(bill.getCustomer().getId())
                 .stream()
